@@ -23,13 +23,15 @@ public class Producto {
     }
     void hayDisponibilidad(){
         if(stock>0){
-            System.out.println("disponibilidad");
+            System.out.println("si hay disponibilidad");
         }else{
             System.out.println("no disponibilidad");
         }
     }
 
-    public void int aplicarDescuento(int ){
+    public  int aplicarDescuento(int descuento){
+        precio = precio - (precio * descuento / 100);
+        return precio;
 
     }
 
